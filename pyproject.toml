@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-mcp"
+version = "0.1.0"
+description = "MCP 外部工具接入：stdio JSON-RPC 客户端、初始化、工具列表与调用示例的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_mcp"]
